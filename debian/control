@@ -1,5 +1,6 @@
 Source: rpds-py
 Section: python
+Maintainer: Pexip AS <packaging@pexip.com>
 XSBC-Pexip-Original-Maintainer: Debian Python Team <team+python@tracker.debian.org>
 XSBC-Pexip-Original-Uploaders: Roland Mas <lolando@debian.org>
 Build-Depends:
