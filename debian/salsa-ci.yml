@@ -1,0 +1,22 @@
+---
+include:
+  - https://salsa.debian.org/salsa-ci-team/pipeline/raw/master/recipes/debian.yml
+
+variables:
+  # False positives for Rust: https://bugs.debian.org/1037521
+  SALSA_CI_DISABLE_BLHC: 1
+
+  # does nothing
+  SALSA_CI_DISABLE_BUILD_PACKAGE_ALL: 1
+
+  # replicates the 'amd64' build
+  SALSA_CI_DISABLE_BUILD_PACKAGE_ANY: 1
+
+  SALSA_CI_ENABLE_BUILD_PACKAGE_PROFILES: 1
+
+test-build-profiles:
+  extends: .test-build-package-profiles
+  parallel:
+    matrix:
+      - BUILD_PROFILES: nocheck
+#      - BUILD_PROFILES: nodoc

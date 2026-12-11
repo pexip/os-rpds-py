@@ -1,26 +1,22 @@
 Source: rpds-py
 Section: python
-Priority: optional
-Maintainer: Pexip AS <packaging@pexip.com>
 XSBC-Pexip-Original-Maintainer: Debian Python Team <team+python@tracker.debian.org>
 XSBC-Pexip-Original-Uploaders: Roland Mas <lolando@debian.org>
-Rules-Requires-Root: no
 Build-Depends:
  debhelper-compat (= 13),
  dh-sequence-python3,
- python3-setuptools,
  python3-all-dev,
  pybuild-plugin-pyproject,
  python3-hatchling,
- python3-pytest,
- python3-traitlets,
+ python3-pytest <!nocheck>,
  python3-maturin,
- librust-pyo3-dev (>= 0.25.1),
- librust-archery-dev,
- librust-rpds-dev (>= 1.1.0),
+ librust-pyo3-dev (>= 0.27.2),
+ librust-pyo3-dev (<< 0.30),
+ librust-archery-dev (>= 1.2.2),
+ librust-rpds-dev (>= 1.2.0),
  cargo,
 Testsuite: autopkgtest-pkg-pybuild
-Standards-Version: 4.7.2
+Standards-Version: 4.7.4
 Homepage: https://github.com/crate-py/rpds
 Vcs-Browser: https://salsa.debian.org/python-team/packages/rpds-py
 Vcs-Git: https://salsa.debian.org/python-team/packages/rpds-py.git

@@ -1,3 +1,45 @@
+rpds-py (0.30.0-4) unstable; urgency=medium
+
+  * Team upload.
+  * Rebuild for Python 3.15 support.
+
+ -- Thomas Goirand <zigo@debian.org>  Sat, 24 Oct 2026 09:17:45 +0200
+
+rpds-py (0.30.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Accept PyO3 0.29 (closes: #1151301).
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 20 Oct 2026 20:05:49 +0100
+
+rpds-py (0.30.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Drop build-dep on python3-setuptools, this uses Hatchling
+  * Drop unused python3-traitlets build-dep
+  * Salsa CI: disable useless jobs, enable <!nocheck> job
+  * Mark build-dep on python3-pytest as <!nocheck>
+  * Bump Standards-Version to 4.7.4, drop Priority: tag
+  * Rewrite d/watch in v5 format
+  * Add debian/upstream/metadata
+
+ -- Alexandre Detiste <tchet@debian.org>  Tue, 30 Jun 2026 08:37:18 +0200
+
+rpds-py (0.30.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Accept pyo3 0.28 (closes: #1131590).
+
+ -- Colin Watson <cjwatson@debian.org>  Tue, 31 Mar 2026 17:04:32 +0100
+
+rpds-py (0.28.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Drop "Rules-Requires-Root: no", default as of dpkg-dev 1.22.13.
+
+ -- Colin Watson <cjwatson@debian.org>  Wed, 03 Dec 2025 15:46:22 +0000
+
 rpds-py (0.27.1-2+pexip25u1) pexip-trixie; urgency=medium
 
   * Backport newer version for compatibility with newer version of rust-pyo3.

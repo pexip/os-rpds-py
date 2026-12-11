@@ -1,20 +1,24 @@
 From: Colin Watson <cjwatson@debian.org>
-Date: Sun, 12 Oct 2025 21:52:00 +0100
-Subject: Accept pyo3 0.26
+Date: Tue, 31 Mar 2026 16:56:15 +0100
+Subject: Accept pyo3 0.28 and 0.29
 
-Last-Update: 2025-10-12
+Bug-Debian: https://bugs.debian.org/1131590
+Bug-Debian: https://bugs.debian.org/1151301
+Last-Update: 2026-10-20
 ---
  Cargo.toml | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/Cargo.toml b/Cargo.toml
-index 1663947..9ea1ff8 100644
+index 7a3b4a7..38b2d68 100644
 --- a/Cargo.toml
 +++ b/Cargo.toml
-@@ -12,5 +12,5 @@ rpds = "1.1.1"
- archery = "1.2.1"
+@@ -12,7 +12,7 @@ rpds = "1.2.0"
+ archery = "1.2.2"
  
  [dependencies.pyo3]
--version = "0.25.1"
-+version = ">=0.25.1,<0.27"
+-version = "0.27.2"
++version = ">=0.27.2,<0.30"
+ # To build extension for PyPy on Windows, "generate-import-lib" is needed:
+ # https://github.com/PyO3/maturin-action/issues/267#issuecomment-2106844429
  features = ["extension-module"]
