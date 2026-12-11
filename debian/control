@@ -24,7 +24,7 @@ Standards-Version: 4.7.2
 Homepage: https://github.com/crate-py/rpds
 Vcs-Browser: https://salsa.debian.org/python-team/packages/rpds-py
 Vcs-Git: https://salsa.debian.org/python-team/packages/rpds-py.git
-XS-Pexip-Upstream: http://deb.debian.org/debian/ trixie
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-rpds-py
 Architecture: any
